@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>React Web About</title>
+        <style>
+            .navigation{
+                display: grid;
+                grid-template-columns: auto auto;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+            .option{
+                padding-top: 27px;
+                
+            }
+            .option a:hover{
+                 text-decoration: none;
+                 background-color: rosybrown;
+                 padding: 20px;
+                 margin-top: 50px;
+            }
+            .option :active{
+                background-color: indianred;
+                color: black;
+            }
+            .option a{
+                padding-right: 40px;
+                margin-left: 0px;
+                text-decoration: none;
+            }
+            .MainBar{
+                display: grid;
+                grid-template-columns: 60% 40%;
+                font-family: cursive;
+            }
+            .women{
+                padding-left:70px;
+               
+            }
+            .kid{
+                padding-left: 30px;
+            }
+            .Container{
+                display: grid;
+                grid-template-columns: 30% 60%;
+                font-family: cursive;
+                
+            }
+            .para{
+                display: grid;
+                grid-template-columns: 60% 40%;
+                font-family: cursive;
+            }
+             .girl{
+                padding-left:70px;
+               
+            }
+            button{
+                border-radius: 50px;
+                background-color: blue;
+            }
+            .navbar{
+                display: flex;
+                justify-content: space-around;
+                
+            }
+            h2 {
+                color: aqua;
+
+            }
+         
+        </style>
+    </head>
+    <body>
+        <nav class="navigation">
+            <div>
+                <h2>React Developer</h2>
+            </div>
+            <div class="option">
+                <a href="task.html">Home</a>
+                <a href="" >About</a>
+                <a href="taskcontact.html">Contact</a>
+                <a href="taskgallery.html">Gallery</a>
+                <a href="taskpage.html">Page</a>
+                <button>Join Class</button>
+            </div>
+        </nav>
+        <main class="MainBar">
+            <div>
+                <h3>Enriching and Fun Early Years <br> 
+                    Matter Preschool Curriculum</h3>
+                    <p> Our curriculum focuses on the holistic development of the child and is suitably
+                        mapped to age-appropriate objectives and outcomes. Based on Dr. Howard
+                        Gardner’s Theory of Multiple Intelligences and Experiential Learning, the
+                        KLAY curriculum empowers the child to be able to establish a routine, follow
+                        directions, make friends and work independently.</p>
+            </div>
+            <div class="Girl">
+                <img src="data:image/jpeg;base64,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" height="200px" width="200px">
+            </div>
+        
+            
+        </main>
+        <main class="Container">
+            <div class="kid">
+                <img src="https://static.vecteezy.com/system/resources/previews/007/106/405/non_2x/a-group-of-children-doing-activities-on-white-background-free-vector.jpg" width="250px">
+            </div>
+            <div>
+                <h3>Socio-emotional & Physical<br>
+                    Development</h3>
+                    <p>A multi-sensory environment that includes group activities, role plays, story time and drama that have been
+                        curated to meet the child’s social, emotional, physical and emotional milestones. We make them ‘Big School
+                        Ready’!</p>
+            </div>
+        </main>
+
+        <main class="para">
+            <div>
+                <h3> Milestones Tracking and<br>
+                    Regular Assessments</h3>
+                    <p> 180 degree evaluation, milestone tracking and regular assessments every
+                        term, to let you know of your childs progress. We also help counsel with
+                        strategies, should a child require a more focused stimulation</p>
+            </div>
+            <div class="girl">
+                <img src="https://www.shutterstock.com/image-illustration/cute-hijab-girl-writing-notes-260nw-2629181063.jpg" height="200px" width="200px">
+            </div>
+        </main>
+        
+    </body>
+
+</html>
